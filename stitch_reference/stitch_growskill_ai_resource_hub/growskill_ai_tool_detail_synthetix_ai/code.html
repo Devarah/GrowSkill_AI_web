@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#071e27",
+                        "inverse-primary": "#bdc2ff",
+                        "surface": "#fbf8ff",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-highest": "#e4e1ea",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#00616d",
+                        "tertiary-container": "#1e333c",
+                        "on-secondary-fixed-variant": "#004f58",
+                        "on-primary-container": "#8690ee",
+                        "surface-container": "#efecf5",
+                        "background": "#fbf8ff",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#f2eff8",
+                        "on-primary-fixed-variant": "#343d96",
+                        "on-secondary": "#ffffff",
+                        "primary": "#000666",
+                        "primary-fixed": "#e0e0ff",
+                        "on-tertiary-container": "#859ba6",
+                        "tertiary-fixed-dim": "#b4cad6",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#1a237e",
+                        "secondary": "#006875",
+                        "on-surface": "#1b1b21",
+                        "secondary-fixed-dim": "#00daf3",
+                        "inverse-surface": "#303036",
+                        "surface-tint": "#4c56af",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#fbf8ff",
+                        "surface-variant": "#e4e1ea",
+                        "on-primary-fixed": "#000767",
+                        "secondary-container": "#00e3fd",
+                        "on-error": "#ffffff",
+                        "tertiary": "#071e27",
+                        "tertiary-fixed": "#cfe6f2",
+                        "outline-variant": "#c6c5d4",
+                        "surface-container-low": "#f5f2fb",
+                        "on-surface-variant": "#454652",
+                        "on-secondary-fixed": "#001f24",
+                        "secondary-fixed": "#9cf0ff",
+                        "outline": "#767683",
+                        "on-tertiary-fixed-variant": "#354a53",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#dbd9e1",
+                        "on-background": "#1b1b21",
+                        "surface-container-high": "#eae7ef",
+                        "primary-fixed-dim": "#bdc2ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "stack-lg": "32px",
+                        "stack-sm": "8px",
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "stack-md": "16px",
+                        "margin-desktop": "48px",
+                        "section-gap": "80px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "body-sm": ["Inter"],
+                        "h1": ["Plus Jakarta Sans"],
+                        "label-caps": ["Inter"],
+                        "h3": ["Plus Jakarta Sans"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "h2": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-sm": ["14px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                        "h1": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "h3": ["24px", {"lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                        "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fbf8ff;
+            color: #1b1b21;
+        }
+        .intellectual-shadow {
+            box-shadow: 0 4px 20px rgba(26, 35, 126, 0.05);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md antialiased">
+<!-- TopNavBar -->
+<header class="bg-surface border-b border-outline-variant/10 shadow-sm fixed top-0 w-full z-50">
+<div class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-stack-lg">
+<span class="font-h3 text-h3 font-bold text-primary tracking-tight">GrowSkill AI</span>
+<nav class="hidden md:flex gap-stack-md">
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-secondary pb-1 font-bold" href="#">Directory</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Comparison</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Resources</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Learning</a>
+</nav>
+</div>
+<div class="flex items-center gap-stack-md">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container-low border border-outline-variant rounded-lg focus:ring-2 focus:ring-secondary-container outline-none text-body-sm transition-all w-64" placeholder="Search AI tools..." type="text"/>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-caps text-label-caps hover:bg-primary-container transition-all active:scale-95">Get Started</button>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-section-gap max-w-container-max mx-auto px-margin-desktop">
+<!-- Hero Section -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-section-gap">
+<div class="md:col-span-8 flex flex-col gap-stack-md justify-center">
+<div class="flex items-center gap-stack-md">
+<div class="w-20 h-20 bg-primary-fixed rounded-xl flex items-center justify-center intellectual-shadow">
+<span class="material-symbols-outlined text-[40px] text-primary" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div>
+<div class="flex items-center gap-stack-sm mb-1">
+<h1 class="font-h1 text-h1 text-primary">Synthetix AI</h1>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-label-caps font-label-caps">Freemium</span>
+</div>
+<p class="text-on-surface-variant font-body-lg text-body-lg">The premier architectural framework for large-scale synthetic data generation.</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 flex items-center justify-end gap-stack-sm">
+<button class="flex items-center gap-2 border-1.5 border-primary text-primary px-6 py-3 rounded-lg font-label-caps text-label-caps hover:bg-surface-container transition-all">
+<span class="material-symbols-outlined text-[20px]" data-icon="bookmark">bookmark</span>
+                    Save Tool
+                </button>
+<button class="bg-secondary text-on-secondary px-8 py-3 rounded-lg font-label-caps text-label-caps intellectual-shadow hover:bg-on-secondary-container transition-all">
+                    Visit Website
+                </button>
+</div>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Main Content -->
+<div class="lg:col-span-8 flex flex-col gap-section-gap">
+<!-- Overview & Use Cases: Bento Layout -->
+<section>
+<h2 class="font-h2 text-h2 text-primary mb-stack-lg border-l-4 border-secondary-fixed-dim pl-4">Overview</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+<div class="bg-surface-container-lowest border border-outline-variant/20 p-stack-lg rounded-xl intellectual-shadow flex flex-col gap-stack-sm">
+<span class="material-symbols-outlined text-secondary" data-icon="description">description</span>
+<h3 class="font-h3 text-h3 text-primary">What is it?</h3>
+<p class="text-on-surface-variant">Synthetix AI leverages proprietary diffusion models to create ultra-realistic datasets for training machine learning models without privacy risks. It bridges the gap between limited real-world data and the massive requirements of modern neural networks.</p>
+</div>
+<div class="bg-primary-container p-stack-lg rounded-xl flex flex-col gap-stack-sm">
+<span class="material-symbols-outlined text-secondary-fixed-dim" data-icon="verified_user">verified_user</span>
+<h3 class="font-h3 text-h3 text-on-primary">Privacy First</h3>
+<p class="text-primary-fixed-dim">Built on a zero-knowledge architecture, Synthetix ensures that no personally identifiable information (PII) ever leaves your local environment, making it compliant with GDPR and HIPAA standards.</p>
+</div>
+<div class="md:col-span-2 bg-surface-container-low border border-outline-variant/10 p-stack-lg rounded-xl">
+<h3 class="font-h3 text-h3 text-primary mb-stack-md">Primary Use Cases</h3>
+<div class="flex flex-wrap gap-stack-sm">
+<span class="bg-white border border-outline-variant/30 px-4 py-2 rounded-full flex items-center gap-2 text-body-sm font-medium">
+<span class="material-symbols-outlined text-[18px]" data-icon="medical_services">medical_services</span> Medical Imaging
+                                </span>
+<span class="bg-white border border-outline-variant/30 px-4 py-2 rounded-full flex items-center gap-2 text-body-sm font-medium">
+<span class="material-symbols-outlined text-[18px]" data-icon="account_balance">account_balance</span> Financial Fraud Detection
+                                </span>
+<span class="bg-white border border-outline-variant/30 px-4 py-2 rounded-full flex items-center gap-2 text-body-sm font-medium">
+<span class="material-symbols-outlined text-[18px]" data-icon="directions_car">directions_car</span> Autonomous Navigation
+                                </span>
+<span class="bg-white border border-outline-variant/30 px-4 py-2 rounded-full flex items-center gap-2 text-body-sm font-medium">
+<span class="material-symbols-outlined text-[18px]" data-icon="retail_nav">navigation</span> Consumer Behavior Prediction
+                                </span>
+</div>
+</div>
+</div>
+</section>
+<!-- Detailed Features -->
+<section>
+<h2 class="font-h2 text-h2 text-primary mb-stack-lg border-l-4 border-secondary-fixed-dim pl-4">Advanced Features</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-stack-md">
+<div class="flex gap-stack-md p-stack-md hover:bg-surface-container transition-colors rounded-lg">
+<div class="bg-secondary-fixed-dim/20 w-12 h-12 rounded-lg flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary" data-icon="schema">schema</span>
+</div>
+<div>
+<h4 class="font-h3 text-[18px] text-primary">Cross-Domain Mapping</h4>
+<p class="text-on-surface-variant text-body-sm">Translate structures from one data domain to another while maintaining relational integrity.</p>
+</div>
+</div>
+<div class="flex gap-stack-md p-stack-md hover:bg-surface-container transition-colors rounded-lg">
+<div class="bg-secondary-fixed-dim/20 w-12 h-12 rounded-lg flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary" data-icon="speed">speed</span>
+</div>
+<div>
+<h4 class="font-h3 text-[18px] text-primary">Instant Latency Scaling</h4>
+<p class="text-on-surface-variant text-body-sm">Generate millions of rows per minute with localized edge-computing nodes.</p>
+</div>
+</div>
+<div class="flex gap-stack-md p-stack-md hover:bg-surface-container transition-colors rounded-lg">
+<div class="bg-secondary-fixed-dim/20 w-12 h-12 rounded-lg flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary" data-icon="analytics">analytics</span>
+</div>
+<div>
+<h4 class="font-h3 text-[18px] text-primary">Bias Audit System</h4>
+<p class="text-on-surface-variant text-body-sm">Automatically detect and correct demographic skews in generated training sets.</p>
+</div>
+</div>
+<div class="flex gap-stack-md p-stack-md hover:bg-surface-container transition-colors rounded-lg">
+<div class="bg-secondary-fixed-dim/20 w-12 h-12 rounded-lg flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary" data-icon="cloud_sync">cloud_sync</span>
+</div>
+<div>
+<h4 class="font-h3 text-[18px] text-primary">API First Architecture</h4>
+<p class="text-on-surface-variant text-body-sm">Seamlessly integrate with Python, R, and JavaScript ecosystems via RESTful endpoints.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Token Efficiency & Cost: Stats Display -->
+<section class="bg-tertiary text-on-tertiary p-10 rounded-2xl intellectual-shadow relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-secondary-fixed-dim opacity-10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+<h2 class="font-h2 text-h2 mb-stack-lg">Token Efficiency &amp; Performance</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter relative z-10">
+<div class="border-r border-on-tertiary-fixed-variant/30 pr-stack-lg">
+<p class="font-label-caps text-label-caps text-tertiary-fixed-dim mb-1">COST PER 1K TOKENS</p>
+<p class="font-h1 text-[48px] text-on-tertiary font-bold">$0.0004</p>
+<p class="text-body-sm text-tertiary-fixed-dim">Competitive pricing for enterprise tiers</p>
+</div>
+<div class="border-r border-on-tertiary-fixed-variant/30 pr-stack-lg">
+<p class="font-label-caps text-label-caps text-tertiary-fixed-dim mb-1">COMPRESSION RATIO</p>
+<p class="font-h1 text-[48px] text-on-tertiary font-bold">12:1</p>
+<p class="text-body-sm text-tertiary-fixed-dim">Advanced context window optimization</p>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-tertiary-fixed-dim mb-1">LATENCY REDUCTION</p>
+<p class="font-h1 text-[48px] text-on-tertiary font-bold">45%</p>
+<p class="text-body-sm text-tertiary-fixed-dim">Faster inference than Standard AI</p>
+</div>
+</div>
+<div class="mt-stack-lg p-stack-md bg-on-tertiary-fixed rounded-lg border border-on-tertiary-fixed-variant/50">
+<div class="flex items-center gap-stack-sm mb-2">
+<span class="material-symbols-outlined text-secondary-fixed-dim" data-icon="lightbulb">lightbulb</span>
+<span class="font-label-caps text-label-caps text-on-tertiary">Efficiency Tip</span>
+</div>
+<p class="text-body-md text-tertiary-fixed-dim">Use the "Sparse-Tensor" mode for tabular data to reduce token consumption by up to 30% without affecting output precision.</p>
+</div>
+</section>
+<!-- Pros & Cons -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="bg-surface border border-outline-variant/10 p-stack-lg rounded-xl">
+<h3 class="font-h3 text-h3 text-primary mb-stack-md flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="thumb_up">thumb_up</span> Pros
+                        </h3>
+<ul class="space-y-stack-sm">
+<li class="flex items-start gap-2 text-on-surface-variant text-body-md">
+<span class="material-symbols-outlined text-secondary text-[18px] mt-1" data-icon="check_circle">check_circle</span>
+                                High-fidelity visual output for CV tasks
+                            </li>
+<li class="flex items-start gap-2 text-on-surface-variant text-body-md">
+<span class="material-symbols-outlined text-secondary text-[18px] mt-1" data-icon="check_circle">check_circle</span>
+                                Native support for 40+ data formats
+                            </li>
+<li class="flex items-start gap-2 text-on-surface-variant text-body-md">
+<span class="material-symbols-outlined text-secondary text-[18px] mt-1" data-icon="check_circle">check_circle</span>
+                                Industry-leading privacy preservation
+                            </li>
+</ul>
+</div>
+<div class="bg-surface border border-outline-variant/10 p-stack-lg rounded-xl">
+<h3 class="font-h3 text-h3 text-primary mb-stack-md flex items-center gap-2">
+<span class="material-symbols-outlined text-error" data-icon="thumb_down">thumb_down</span> Cons
+                        </h3>
+<ul class="space-y-stack-sm">
+<li class="flex items-start gap-2 text-on-surface-variant text-body-md">
+<span class="material-symbols-outlined text-error text-[18px] mt-1" data-icon="cancel">cancel</span>
+                                Steep learning curve for non-technical users
+                            </li>
+<li class="flex items-start gap-2 text-on-surface-variant text-body-md">
+<span class="material-symbols-outlined text-error text-[18px] mt-1" data-icon="cancel">cancel</span>
+                                GPU requirements for local hosting are high
+                            </li>
+<li class="flex items-start gap-2 text-on-surface-variant text-body-md">
+<span class="material-symbols-outlined text-error text-[18px] mt-1" data-icon="cancel">cancel</span>
+                                Limited community support for Free tier
+                            </li>
+</ul>
+</div>
+</section>
+<!-- Ratings & Reviews -->
+<section>
+<div class="flex justify-between items-end mb-stack-lg">
+<h2 class="font-h2 text-h2 text-primary border-l-4 border-secondary-fixed-dim pl-4">Community Insights</h2>
+<div class="text-right">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star_half">star_half</span>
+<span class="font-h3 text-primary ml-2">4.7</span>
+</div>
+<p class="text-label-caps text-outline uppercase">Based on 1.2k ratings</p>
+</div>
+</div>
+<div class="space-y-stack-md">
+<div class="bg-white p-stack-lg rounded-xl border border-outline-variant/10 intellectual-shadow">
+<div class="flex justify-between mb-4">
+<div class="flex items-center gap-stack-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center font-bold text-primary">JD</div>
+<div>
+<p class="font-label-caps text-label-caps text-primary">Julianna Drasner</p>
+<p class="text-body-sm text-outline">ML Engineer at TechCore</p>
+</div>
+</div>
+<div class="flex text-secondary-fixed-dim">
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<p class="text-on-surface-variant">Synthetix has completely changed our dev-cycle. We no longer wait weeks for data clearinghouses. The accuracy of the synthetic medical records is frighteningly good.</p>
+</div>
+<div class="bg-white p-stack-lg rounded-xl border border-outline-variant/10 intellectual-shadow">
+<div class="flex justify-between mb-4">
+<div class="flex items-center gap-stack-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center font-bold text-primary">MS</div>
+<div>
+<p class="font-label-caps text-label-caps text-primary">Markus S.</p>
+<p class="text-body-sm text-outline">Data Scientist</p>
+</div>
+</div>
+<div class="flex text-secondary-fixed-dim">
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="star_outline">star_outline</span>
+</div>
+</div>
+<p class="text-on-surface-variant">Powerful, but documentation for the Python SDK could be more detailed. If you're not comfortable with CLI, you might struggle for the first few days.</p>
+</div>
+</div>
+</section>
+</div>
+<!-- Sidebar -->
+<aside class="lg:col-span-4 flex flex-col gap-stack-lg">
+<div class="bg-surface-container-low p-stack-lg rounded-2xl border border-outline-variant/10 sticky top-28">
+<h3 class="font-label-caps text-label-caps text-primary mb-stack-md tracking-widest">RELATED TOOLS</h3>
+<div class="space-y-stack-md">
+<a class="group flex items-center gap-stack-md p-stack-sm rounded-lg hover:bg-white transition-all" href="#">
+<div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center border border-outline-variant/20 shadow-sm">
+<span class="material-symbols-outlined text-primary" data-icon="database">database</span>
+</div>
+<div>
+<p class="font-body-md text-body-md text-primary font-bold group-hover:text-secondary transition-colors">DataGen Pro</p>
+<p class="text-body-sm text-on-surface-variant">Alternative tabular synthesis</p>
+</div>
+</a>
+<a class="group flex items-center gap-stack-md p-stack-sm rounded-lg hover:bg-white transition-all" href="#">
+<div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center border border-outline-variant/20 shadow-sm">
+<span class="material-symbols-outlined text-primary" data-icon="visibility">visibility</span>
+</div>
+<div>
+<p class="font-body-md text-body-md text-primary font-bold group-hover:text-secondary transition-colors">VisionForge</p>
+<p class="text-body-sm text-on-surface-variant">3D environment generator</p>
+</div>
+</a>
+<a class="group flex items-center gap-stack-md p-stack-sm rounded-lg hover:bg-white transition-all" href="#">
+<div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center border border-outline-variant/20 shadow-sm">
+<span class="material-symbols-outlined text-primary" data-icon="security">security</span>
+</div>
+<div>
+<p class="font-body-md text-body-md text-primary font-bold group-hover:text-secondary transition-colors">AnonymizeX</p>
+<p class="text-body-sm text-on-surface-variant">PII masking suite</p>
+</div>
+</a>
+</div>
+<div class="mt-8 pt-8 border-t border-outline-variant/20">
+<h3 class="font-label-caps text-label-caps text-primary mb-stack-md tracking-widest">RESOURCES</h3>
+<div class="flex flex-col gap-stack-sm">
+<a class="flex items-center justify-between text-body-sm text-on-surface-variant hover:text-primary py-1" href="#">
+                                API Documentation <span class="material-symbols-outlined text-[16px]" data-icon="open_in_new">open_in_new</span>
+</a>
+<a class="flex items-center justify-between text-body-sm text-on-surface-variant hover:text-primary py-1" href="#">
+                                Case Study: Fintech <span class="material-symbols-outlined text-[16px]" data-icon="open_in_new">open_in_new</span>
+</a>
+<a class="flex items-center justify-between text-body-sm text-on-surface-variant hover:text-primary py-1" href="#">
+                                Pricing Sheet <span class="material-symbols-outlined text-[16px]" data-icon="open_in_new">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Promo Card in Sidebar -->
+<div class="mt-8 p-stack-lg bg-secondary-container rounded-xl text-on-secondary-container relative overflow-hidden">
+<div class="relative z-10">
+<h4 class="font-h3 text-[18px] mb-2">Need a Custom Demo?</h4>
+<p class="text-body-sm mb-4">Get a personalized walkthrough of the Synthetix enterprise features.</p>
+<button class="bg-on-secondary-container text-white w-full py-3 rounded-lg font-label-caps text-label-caps shadow-sm">Schedule Demo</button>
+</div>
+<span class="material-symbols-outlined absolute -bottom-4 -right-4 text-[100px] opacity-10" data-icon="calendar_month">calendar_month</span>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-tertiary text-on-tertiary border-t border-on-tertiary-fixed-variant/30">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop py-stack-lg max-w-container-max mx-auto gap-stack-md">
+<div>
+<span class="font-h3 text-h3 font-bold text-on-tertiary block mb-1">GrowSkill AI</span>
+<p class="font-body-sm text-body-sm text-tertiary-fixed-dim">© 2024 GrowSkill AI. Professional AI Curation &amp; Education Hub.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-gutter">
+<a class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-on-tertiary transition-colors hover:underline decoration-secondary" href="#">Directory</a>
+<a class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-on-tertiary transition-colors hover:underline decoration-secondary" href="#">Comparison Tool</a>
+<a class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-on-tertiary transition-colors hover:underline decoration-secondary" href="#">AI Newsletter</a>
+<a class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-on-tertiary transition-colors hover:underline decoration-secondary" href="#">Privacy</a>
+<a class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-on-tertiary transition-colors hover:underline decoration-secondary" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</body></html>

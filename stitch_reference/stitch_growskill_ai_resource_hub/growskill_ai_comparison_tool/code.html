@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#071e27",
+                    "inverse-primary": "#bdc2ff",
+                    "surface": "#fbf8ff",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-highest": "#e4e1ea",
+                    "error-container": "#ffdad6",
+                    "on-secondary-container": "#00616d",
+                    "tertiary-container": "#1e333c",
+                    "on-secondary-fixed-variant": "#004f58",
+                    "on-primary-container": "#8690ee",
+                    "surface-container": "#efecf5",
+                    "background": "#fbf8ff",
+                    "on-primary": "#ffffff",
+                    "inverse-on-surface": "#f2eff8",
+                    "on-primary-fixed-variant": "#343d96",
+                    "on-secondary": "#ffffff",
+                    "primary": "#000666",
+                    "primary-fixed": "#e0e0ff",
+                    "on-tertiary-container": "#859ba6",
+                    "tertiary-fixed-dim": "#b4cad6",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-container": "#1a237e",
+                    "secondary": "#006875",
+                    "on-surface": "#1b1b21",
+                    "secondary-fixed-dim": "#00daf3",
+                    "inverse-surface": "#303036",
+                    "surface-tint": "#4c56af",
+                    "on-error-container": "#93000a",
+                    "surface-bright": "#fbf8ff",
+                    "surface-variant": "#e4e1ea",
+                    "on-primary-fixed": "#000767",
+                    "secondary-container": "#00e3fd",
+                    "on-error": "#ffffff",
+                    "tertiary": "#071e27",
+                    "tertiary-fixed": "#cfe6f2",
+                    "outline-variant": "#c6c5d4",
+                    "surface-container-low": "#f5f2fb",
+                    "on-surface-variant": "#454652",
+                    "on-secondary-fixed": "#001f24",
+                    "secondary-fixed": "#9cf0ff",
+                    "outline": "#767683",
+                    "on-tertiary-fixed-variant": "#354a53",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#dbd9e1",
+                    "on-background": "#1b1b21",
+                    "surface-container-high": "#eae7ef",
+                    "primary-fixed-dim": "#bdc2ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "stack-lg": "32px",
+                    "stack-sm": "8px",
+                    "container-max": "1280px",
+                    "unit": "8px",
+                    "stack-md": "16px",
+                    "margin-desktop": "48px",
+                    "section-gap": "80px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "body-sm": ["Inter"],
+                    "h1": ["Plus Jakarta Sans"],
+                    "label-caps": ["Inter"],
+                    "h3": ["Plus Jakarta Sans"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "h2": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "body-sm": ["14px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                    "h1": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "h3": ["24px", {"lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .comparison-scroll::-webkit-scrollbar {
+            height: 6px;
+        }
+        .comparison-scroll::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .comparison-scroll::-webkit-scrollbar-thumb {
+            background: #e4e1ea;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased">
+<!-- TopNavBar Shell -->
+<nav class="bg-surface dark:bg-inverse-surface border-b border-outline-variant/10 dark:border-outline/20 shadow-sm fixed top-0 w-full z-50">
+<div class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-8">
+<span class="font-h3 text-h3 font-bold text-primary dark:text-inverse-primary tracking-tight">GrowSkill AI</span>
+<div class="hidden md:flex gap-6">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors font-body-md text-body-md" href="#">Directory</a>
+<a class="text-primary dark:text-inverse-primary border-b-2 border-secondary dark:border-secondary-fixed-dim pb-1 font-bold font-body-md text-body-md" href="#">Comparison</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors font-body-md text-body-md" href="#">Resources</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors font-body-md text-body-md" href="#">Learning</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container-low border border-outline-variant/30 rounded-lg text-body-sm focus:outline-none focus:border-secondary transition-all w-64" placeholder="Search resources..." type="text"/>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-caps text-label-caps hover:bg-primary-container transition-all active:scale-95">Get Started</button>
+</div>
+</div>
+</nav>
+<main class="pt-[100px] pb-section-gap">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<!-- Page Header -->
+<div class="mb-stack-lg flex flex-col md:flex-row md:items-end justify-between gap-gutter">
+<div>
+<h1 class="font-h1 text-h1 text-primary mb-2">AI Comparison Tool</h1>
+<p class="text-on-surface-variant text-body-lg max-w-2xl">Make data-driven decisions. Compare leading AI models side-by-side on performance, cost, and efficiency.</p>
+</div>
+<div class="relative w-full max-w-xs">
+<label class="font-label-caps text-label-caps text-on-surface-variant block mb-2">Add Tool to Compare</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-secondary text-[20px]">add_circle</span>
+<input class="w-full pl-10 pr-4 py-3 bg-white border border-outline-variant/40 rounded-lg shadow-sm focus:border-secondary focus:ring-2 focus:ring-secondary/10 outline-none transition-all" placeholder="Type AI tool name..." type="text"/>
+</div>
+</div>
+</div>
+<!-- Comparison Table Container -->
+<div class="bg-white border border-outline-variant/20 rounded-xl shadow-sm overflow-hidden">
+<div class="comparison-scroll overflow-x-auto">
+<table class="w-full border-collapse">
+<thead>
+<tr class="bg-surface-container-low">
+<th class="p-gutter text-left border-r border-outline-variant/10 w-64 min-w-[240px]">
+<span class="font-label-caps text-label-caps text-outline">CRITERIA</span>
+</th>
+<!-- Tool 1 Header -->
+<th class="p-gutter border-r border-outline-variant/10 min-w-[280px]">
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-xl bg-primary-container/10 flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary text-4xl" data-weight="fill">token</span>
+</div>
+<h3 class="font-h3 text-h3 text-primary mb-1">Synthetix AI</h3>
+<span class="bg-secondary-container/20 text-on-secondary-container text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">Enterprise Choice</span>
+</div>
+</th>
+<!-- Tool 2 Header -->
+<th class="p-gutter border-r border-outline-variant/10 min-w-[280px]">
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-xl bg-secondary-container/10 flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-secondary text-4xl" data-weight="fill">code_blocks</span>
+</div>
+<h3 class="font-h3 text-h3 text-primary mb-1">PrismaCode</h3>
+<span class="bg-outline-variant/20 text-on-surface-variant text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">Developer Focused</span>
+</div>
+</th>
+<!-- Tool 3 Header -->
+<th class="p-gutter min-w-[280px]">
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-xl bg-tertiary-fixed/30 flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-tertiary text-4xl" data-weight="fill">bubble_chart</span>
+</div>
+<h3 class="font-h3 text-h3 text-primary mb-1">InsightFlow</h3>
+<span class="bg-secondary-container/20 text-on-secondary-container text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">Efficiency Leader</span>
+</div>
+</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10">
+<!-- Pricing Model Row -->
+<tr>
+<td class="p-gutter bg-surface-container-lowest border-r border-outline-variant/10">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[20px]">payments</span>
+<span class="font-body-md font-semibold text-on-surface">Pricing Model</span>
+</div>
+</td>
+<td class="p-gutter text-center border-r border-outline-variant/10">
+<p class="text-body-md text-on-surface-variant">$0.02 / 1k Tokens</p>
+<p class="text-[12px] text-outline mt-1">Tiered Enterprise</p>
+</td>
+<td class="p-gutter text-center border-r border-outline-variant/10">
+<p class="text-body-md text-on-surface-variant">$19 / Month</p>
+<p class="text-[12px] text-outline mt-1">Unlimited Base Access</p>
+</td>
+<td class="p-gutter text-center">
+<p class="text-body-md text-on-surface-variant">Pay-as-you-go</p>
+<p class="text-[12px] text-outline mt-1">Free Tier Available</p>
+</td>
+</tr>
+<!-- Primary Use Case Row -->
+<tr>
+<td class="p-gutter bg-surface-container-lowest border-r border-outline-variant/10">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[20px]">assignment_turned_in</span>
+<span class="font-body-md font-semibold text-on-surface">Primary Use Case</span>
+</div>
+</td>
+<td class="p-gutter text-center border-r border-outline-variant/10">
+<p class="text-body-md text-on-surface-variant">Large Scale Creative</p>
+</td>
+<td class="p-gutter text-center border-r border-outline-variant/10">
+<p class="text-body-md text-on-surface-variant">Automated Refactoring</p>
+</td>
+<td class="p-gutter text-center">
+<p class="text-body-md text-on-surface-variant">Data Synthesis &amp; ETL</p>
+</td>
+</tr>
+<!-- Token Efficiency Row -->
+<tr>
+<td class="p-gutter bg-surface-container-lowest border-r border-outline-variant/10">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[20px]">speed</span>
+<span class="font-body-md font-semibold text-on-surface">Token Efficiency</span>
+</div>
+</td>
+<td class="p-gutter text-center border-r border-outline-variant/10">
+<div class="w-full bg-surface-container-high h-2 rounded-full max-w-[140px] mx-auto overflow-hidden">
+<div class="bg-primary h-full w-[85%]"></div>
+</div>
+<p class="text-[12px] text-outline mt-2">85% Optimization</p>
+</td>
+<td class="p-gutter text-center border-r border-outline-variant/10">
+<div class="w-full bg-surface-container-high h-2 rounded-full max-w-[140px] mx-auto overflow-hidden">
+<div class="bg-secondary h-full w-[70%]"></div>
+</div>
+<p class="text-[12px] text-outline mt-2">70% Optimization</p>
+</td>
+<td class="p-gutter text-center">
+<div class="w-full bg-surface-container-high h-2 rounded-full max-w-[140px] mx-auto overflow-hidden">
+<div class="bg-secondary-fixed-dim h-full w-[95%]"></div>
+</div>
+<p class="text-[12px] text-outline mt-2">95% Optimization</p>
+</td>
+</tr>
+<!-- Key Features Row -->
+<tr>
+<td class="p-gutter bg-surface-container-lowest border-r border-outline-variant/10 align-top">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[20px]">star_outline</span>
+<span class="font-body-md font-semibold text-on-surface">Key Features</span>
+</div>
+</td>
+<td class="p-gutter border-r border-outline-variant/10">
+<ul class="text-body-sm text-on-surface-variant space-y-2">
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[16px] mt-0.5">check_circle</span> Multi-modal Synthesis</li>
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[16px] mt-0.5">check_circle</span> Advanced Reasoning</li>
+</ul>
+</td>
+<td class="p-gutter border-r border-outline-variant/10">
+<ul class="text-body-sm text-on-surface-variant space-y-2">
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[16px] mt-0.5">check_circle</span> Git Integration</li>
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[16px] mt-0.5">check_circle</span> Context Injection</li>
+</ul>
+</td>
+<td class="p-gutter">
+<ul class="text-body-sm text-on-surface-variant space-y-2">
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[16px] mt-0.5">check_circle</span> Real-time Analysis</li>
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[16px] mt-0.5">check_circle</span> Zero-shot Labeling</li>
+</ul>
+</td>
+</tr>
+<!-- User Rating Row -->
+<tr>
+<td class="p-gutter bg-surface-container-lowest border-r border-outline-variant/10">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[20px]">reviews</span>
+<span class="font-body-md font-semibold text-on-surface">User Rating</span>
+</div>
+</td>
+<td class="p-gutter text-center border-r border-outline-variant/10">
+<div class="flex items-center justify-center gap-1 text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">star</span>
+</div>
+<p class="text-[12px] text-outline mt-1">4.8 (2.4k reviews)</p>
+</td>
+<td class="p-gutter text-center border-r border-outline-variant/10">
+<div class="flex items-center justify-center gap-1 text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<p class="text-[12px] text-outline mt-1">4.5 (1.8k reviews)</p>
+</td>
+<td class="p-gutter text-center">
+<div class="flex items-center justify-center gap-1 text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-[12px] text-outline mt-1">4.9 (3.1k reviews)</p>
+</td>
+</tr>
+</tbody>
+<tfoot>
+<tr>
+<td class="p-gutter bg-surface-container-low border-r border-outline-variant/10"></td>
+<td class="p-gutter text-center border-r border-outline-variant/10">
+<button class="w-full bg-primary text-on-primary py-3 rounded-lg font-label-caps text-label-caps hover:bg-primary-container transition-all">View Details</button>
+</td>
+<td class="p-gutter text-center border-r border-outline-variant/10">
+<button class="w-full bg-surface-container-highest text-primary py-3 rounded-lg font-label-caps text-label-caps hover:bg-outline-variant/40 transition-all border border-outline-variant/30">View Details</button>
+</td>
+<td class="p-gutter text-center">
+<button class="w-full bg-secondary text-on-secondary py-3 rounded-lg font-label-caps text-label-caps hover:bg-on-secondary-fixed-variant transition-all">Try InsightFlow</button>
+</td>
+</tr>
+</tfoot>
+</table>
+</div>
+</div>
+<!-- Bento Info Cards -->
+<div class="mt-section-gap grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="md:col-span-2 bg-primary-container text-on-primary-container p-stack-lg rounded-xl flex flex-col justify-between min-h-[320px] relative overflow-hidden group">
+<div class="relative z-10">
+<span class="font-label-caps text-label-caps bg-on-primary-container/20 px-3 py-1 rounded-full mb-4 inline-block">Analysis Insight</span>
+<h2 class="font-h2 text-h2 mb-4">Synthetix AI maintains the highest reasoning depth for creative logic.</h2>
+<p class="font-body-md text-on-primary-container/80 max-w-lg">Based on our internal benchmarks, Synthetix outperformed competitors by 22% in creative reasoning tasks while maintaining a competitive price point for enterprise clusters.</p>
+</div>
+<div class="relative z-10">
+<button class="flex items-center gap-2 font-label-caps text-label-caps group-hover:gap-4 transition-all">
+                            Read Full Report <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<!-- Decorative Graphic -->
+<div class="absolute -right-10 -bottom-10 w-64 h-64 bg-secondary/20 rounded-full blur-3xl"></div>
+</div>
+<div class="bg-white border border-outline-variant/20 p-stack-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 bg-secondary/10 text-secondary flex items-center justify-center rounded-lg mb-4">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<h3 class="font-h3 text-h3 text-primary mb-2">Expert Curation</h3>
+<p class="text-on-surface-variant text-body-sm">Every tool listed on GrowSkill AI is manually vetted by our panel of AI Researchers and Ethicists to ensure quality and reliability.</p>
+</div>
+<div class="mt-6">
+<img class="w-full h-32 object-cover rounded-lg" data-alt="A diverse group of professional technology researchers in a bright, modern office setting collaborating over data visualizations on high-resolution screens. The environment is clean and professional with a white and deep indigo color palette, featuring warm natural light and focused expressions. The overall atmosphere is one of academic precision and corporate expertise." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEVC8oDbo3gFj7AzeOQbg3IxdW2VS3czColda6ziYyNn7MT_ENtUu_ZF3acZuRa8uuI98NMQtU5-AiSh3nz2ezEW9OEdkF8RfbMFLqN8YnoCGIUj2a245aJgmzlh2E3ZCYFnMKXEBlqK5mL6LxbwXLv4RhfckWOzWH90g8Czhn3AGvZH3hUJb9zu1Gsu_OwG5id1l07j2_1DJp3PLsUcs_HwxQf9SGCR36Idn_kXMvZ1dvAl2bSgSbNtRVyt3ox_inGGukQgAoVFU"/>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-tertiary dark:bg-on-tertiary-fixed border-t border-on-tertiary-fixed-variant/30">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop py-stack-lg max-w-container-max mx-auto gap-stack-md">
+<div class="flex flex-col gap-2">
+<span class="font-h3 text-h3 font-bold text-on-tertiary">GrowSkill AI</span>
+<p class="text-tertiary-fixed-dim font-body-sm text-body-sm max-w-xs">© 2024 GrowSkill AI. Professional AI Curation &amp; Education Hub.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-tertiary-fixed-dim hover:text-on-tertiary transition-colors font-body-sm text-body-sm hover:underline decoration-secondary" href="#">Directory</a>
+<a class="text-secondary-fixed-dim font-bold font-body-sm text-body-sm hover:underline decoration-secondary" href="#">Comparison Tool</a>
+<a class="text-tertiary-fixed-dim hover:text-on-tertiary transition-colors font-body-sm text-body-sm hover:underline decoration-secondary" href="#">AI Newsletter</a>
+<a class="text-tertiary-fixed-dim hover:text-on-tertiary transition-colors font-body-sm text-body-sm hover:underline decoration-secondary" href="#">Privacy</a>
+<a class="text-tertiary-fixed-dim hover:text-on-tertiary transition-colors font-body-sm text-body-sm hover:underline decoration-secondary" href="#">Submit Resource</a>
+<a class="text-tertiary-fixed-dim hover:text-on-tertiary transition-colors font-body-sm text-body-sm hover:underline decoration-secondary" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</body></html>

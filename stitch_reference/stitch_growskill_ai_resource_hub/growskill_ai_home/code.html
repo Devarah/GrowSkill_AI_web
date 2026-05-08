@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fbf8ff;
+        }
+        .font-h1, .font-h2, .font-h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#071e27",
+                        "inverse-primary": "#bdc2ff",
+                        "surface": "#fbf8ff",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-highest": "#e4e1ea",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#00616d",
+                        "tertiary-container": "#1e333c",
+                        "on-secondary-fixed-variant": "#004f58",
+                        "on-primary-container": "#8690ee",
+                        "surface-container": "#efecf5",
+                        "background": "#fbf8ff",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#f2eff8",
+                        "on-primary-fixed-variant": "#343d96",
+                        "on-secondary": "#ffffff",
+                        "primary": "#000666",
+                        "primary-fixed": "#e0e0ff",
+                        "on-tertiary-container": "#859ba6",
+                        "tertiary-fixed-dim": "#b4cad6",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#1a237e",
+                        "secondary": "#006875",
+                        "on-surface": "#1b1b21",
+                        "secondary-fixed-dim": "#00daf3",
+                        "inverse-surface": "#303036",
+                        "surface-tint": "#4c56af",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#fbf8ff",
+                        "surface-variant": "#e4e1ea",
+                        "on-primary-fixed": "#000767",
+                        "secondary-container": "#00e3fd",
+                        "on-error": "#ffffff",
+                        "tertiary": "#071e27",
+                        "tertiary-fixed": "#cfe6f2",
+                        "outline-variant": "#c6c5d4",
+                        "surface-container-low": "#f5f2fb",
+                        "on-surface-variant": "#454652",
+                        "on-secondary-fixed": "#001f24",
+                        "secondary-fixed": "#9cf0ff",
+                        "outline": "#767683",
+                        "on-tertiary-fixed-variant": "#354a53",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#dbd9e1",
+                        "on-background": "#1b1b21",
+                        "surface-container-high": "#eae7ef",
+                        "primary-fixed-dim": "#bdc2ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "stack-lg": "32px",
+                        "stack-sm": "8px",
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "stack-md": "16px",
+                        "margin-desktop": "48px",
+                        "section-gap": "80px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "body-sm": ["Inter"],
+                        "h1": ["Plus Jakarta Sans"],
+                        "label-caps": ["Inter"],
+                        "h3": ["Plus Jakarta Sans"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "h2": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-sm": ["14px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                        "h1": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "h3": ["24px", {"lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                        "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface">
+<header class="bg-surface docked full-width top-0 border-b border-outline-variant/10 shadow-sm sticky z-50">
+<div class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-2">
+<img alt="GrowSkill AI Logo" class="h-8 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBl2WT1sfb2oBjwUYJe92LzX65m-N6X0dKmL4zNryreAUfQd7RENBDFdZAn2LtynKPQcTqhumNF9NDIRZ7QsuZRYZP449EB8WTcW1x46jCuxix0FZ2RLf-tx7tMD70g1b8SzL1Ef0RjpgHuD_ZyskVuN5WGqJaPn22QMB41XPQgTHSpfCzQQF5xFtjzn5zA-JPsrYyzCAkFDibI7tTbFCrDMM92sfh1Icd2QR4BXcLWu-tdNdzyHW1RVGf7xBQ1dZCJkz8PSmVCIT4"/>
+<span class="font-h3 text-h3 font-bold text-primary tracking-tight">GrowSkill AI</span>
+</div>
+<nav class="hidden md:flex items-center gap-gutter">
+<a class="text-primary border-b-2 border-secondary pb-1 font-bold font-label-caps text-label-caps" href="#">Directory</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Comparison</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Resources</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Learning</a>
+</nav>
+<div class="flex items-center gap-stack-md">
+<button class="material-symbols-outlined text-on-surface-variant hover:bg-surface-container p-2 rounded-full transition-all">search</button>
+<button class="bg-primary text-on-primary font-label-caps text-label-caps px-stack-lg py-2 rounded-lg hover:shadow-lg active:scale-95 transition-all">Get Started</button>
+</div>
+</div>
+</header>
+<main>
+<section class="relative pt-section-gap pb-section-gap overflow-hidden">
+<div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-12 gap-gutter items-center">
+<div class="col-span-12 lg:col-span-7 z-10">
+<div class="inline-flex items-center gap-2 bg-secondary-container/30 text-secondary border border-secondary/20 rounded-full px-4 py-1 mb-stack-md">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-label-caps text-label-caps">Advanced AI Curation</span>
+</div>
+<h1 class="font-h1 text-h1 text-primary mb-stack-md max-w-2xl">
+                        Navigate the AI Frontier with Academic Precision.
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-lg max-w-xl">
+                        Professional curation of the world’s most powerful AI tools, frameworks, and research. Cut through the noise and scale your intelligence.
+                    </p>
+<div class="relative max-w-2xl bg-white border border-outline-variant/30 rounded-xl shadow-lg p-2 flex items-center gap-4 focus-within:ring-2 focus-within:ring-secondary-container transition-all">
+<span class="material-symbols-outlined text-outline ml-3">search</span>
+<input class="w-full border-none focus:ring-0 bg-transparent font-body-md text-on-surface py-3" placeholder="Search 1,200+ AI tools, research papers, or assistants..." type="text"/>
+<button class="bg-primary text-on-primary px-6 py-3 rounded-lg font-label-caps text-label-caps hover:bg-primary-container transition-colors">
+                            Omnisearch
+                        </button>
+</div>
+<div class="mt-stack-lg flex flex-wrap gap-stack-sm items-center">
+<span class="font-label-caps text-label-caps text-outline">Trending:</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-full font-label-caps text-[10px] text-on-surface-variant">Llama 3.1</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-full font-label-caps text-[10px] text-on-surface-variant">Flux.1 Pro</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-full font-label-caps text-[10px] text-on-surface-variant">Claude Artifacts</span>
+</div>
+</div>
+<div class="hidden lg:block col-span-5 relative">
+<div class="relative z-10 rounded-2xl overflow-hidden shadow-2xl border border-outline-variant/10">
+<img class="w-full h-[500px] object-cover" data-alt="A macro photograph of a sophisticated translucent glass sculpture representing neural pathways. The sculpture is illuminated by soft electric cyan and deep indigo lights from beneath, creating a professional intellectual atmosphere. The background is a clean, bright minimalist studio with high-key lighting. The overall mood is high-tech, calm, and visionary, perfectly aligning with a corporate modern AI aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBH9NqhoJa4uQblD1OBGsdXdR9PzhpN6j8l-edlF4WjKS2D83y-Zio0rIwJrXzdTdU4IrWkLUQpz_zH3n7LxSTfYWRARE8mll_rNOPqMMaG_Flfyp2NoQlcEDHnx_SIb3ybrbvsuO1BuFNx0OIBKlahoMgLMY8mH8bt724qr74Na_KeT-u71fPPe70aOvjOzj4l5RrzcjmPNMHA8MjiTCVamwtUbh4wc-nASiEfboYTx1wGwt-Ej8AKc_ZxUhfxb-G6iXgFkbFQfqk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent"></div>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-xl border border-outline-variant/20 z-20 max-w-[200px]">
+<div class="text-secondary font-h3 text-h3 font-bold">1,200+</div>
+<div class="text-on-surface-variant font-label-caps text-label-caps">Verified Resources</div>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-surface-container-low py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex justify-between items-end mb-stack-lg">
+<div>
+<h2 class="font-h2 text-h2 text-primary">Discover Categories</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Explore specialized tools curated for professional workflows.</p>
+</div>
+<a class="text-secondary font-label-caps text-label-caps flex items-center gap-1 hover:underline" href="#">
+                        View Directory <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-white p-gutter rounded-xl border border-outline-variant/10 shadow-sm hover:translate-y-[-4px] transition-transform duration-300">
+<div class="w-12 h-12 rounded-lg bg-primary/5 flex items-center justify-center mb-stack-md text-primary">
+<span class="material-symbols-outlined">description</span>
+</div>
+<h3 class="font-h3 text-h3 text-primary mb-stack-sm">LLMs &amp; Text</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-stack-md">From enterprise agents to creative writers. Explore the frontier of natural language processing.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 rounded bg-surface-container text-outline font-label-caps text-[10px]">Open Source</span>
+<span class="px-2 py-1 rounded bg-surface-container text-outline font-label-caps text-[10px]">Proprietary</span>
+</div>
+</div>
+<div class="bg-white p-gutter rounded-xl border border-outline-variant/10 shadow-sm hover:translate-y-[-4px] transition-transform duration-300">
+<div class="w-12 h-12 rounded-lg bg-primary/5 flex items-center justify-center mb-stack-md text-primary">
+<span class="material-symbols-outlined">palette</span>
+</div>
+<h3 class="font-h3 text-h3 text-primary mb-stack-sm">Image Synthesis</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-stack-md">Generative art, photorealistic rendering, and architectural visualization tools for professionals.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 rounded bg-surface-container text-outline font-label-caps text-[10px]">Stable Diffusion</span>
+<span class="px-2 py-1 rounded bg-surface-container text-outline font-label-caps text-[10px]">Design</span>
+</div>
+</div>
+<div class="bg-white p-gutter rounded-xl border border-outline-variant/10 shadow-sm hover:translate-y-[-4px] transition-transform duration-300">
+<div class="w-12 h-12 rounded-lg bg-primary/5 flex items-center justify-center mb-stack-md text-primary">
+<span class="material-symbols-outlined">terminal</span>
+</div>
+<h3 class="font-h3 text-h3 text-primary mb-stack-sm">Code Assistants</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-stack-md">Accelerate development with AI-powered IDEs, bug detection, and automated documentation.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 rounded bg-surface-container text-outline font-label-caps text-[10px]">VS Code</span>
+<span class="px-2 py-1 rounded bg-surface-container text-outline font-label-caps text-[10px]">DevOps</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-12 gap-gutter">
+<div class="col-span-12 lg:col-span-8">
+<div class="flex items-center gap-3 mb-stack-lg">
+<span class="material-symbols-outlined text-primary">trending_up</span>
+<h2 class="font-h2 text-h2 text-primary">Trending AI Research</h2>
+</div>
+<div class="space-y-stack-md">
+<div class="group flex gap-gutter p-gutter bg-white border border-outline-variant/10 rounded-xl hover:shadow-md transition-shadow cursor-pointer">
+<div class="w-24 h-24 rounded-lg bg-surface-container flex-shrink-0 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="A stylized technical diagram of a neural network architecture with glowing connection nodes in a deep indigo and white space. The image is clean and high-contrast, representing advanced scientific research in artificial intelligence. The style is professional, intellectual, and minimalist with a focus on abstract data structures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCa0ANOMpCgU3nyiYFWCVjKaK51CUsCzg52seWJbXR6gpicv9XVNbpDBFcR6vqNFoeSg4MdojPu_oxs6nmooj53MDthgcANqO-jbs9Rh44qXZqcD9gqiYh9oBiQe0reujJd9aUVtDNcsCxSJQCFPTghn1_4rysfBQL34-OtsEewECZYsTAA8GNKBEof7IaIvLAiacxK-Hatfxxs71Ipp0H3_z5P1zsmEAuyTSqm5IeOjAylizhXjjFQ1f-Od4_XfExFw9vU5fZd8cU"/>
+</div>
+<div class="flex flex-col justify-center">
+<div class="flex items-center gap-2 mb-1">
+<span class="font-label-caps text-[10px] text-secondary bg-secondary-container/20 px-2 py-0.5 rounded">BREAKTHROUGH</span>
+<span class="font-body-sm text-body-sm text-outline">Oct 24, 2024</span>
+</div>
+<h4 class="font-h3 text-h3 text-on-surface group-hover:text-primary transition-colors">Attention is Not All You Need: The Rise of Linear Recurrent Units</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 line-clamp-1">Exploring the efficiency gains of new state-space models vs traditional transformers...</p>
+</div>
+</div>
+<div class="group flex gap-gutter p-gutter bg-white border border-outline-variant/10 rounded-xl hover:shadow-md transition-shadow cursor-pointer">
+<div class="w-24 h-24 rounded-lg bg-surface-container flex-shrink-0 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="Close-up of a high-tech computer server rack with blinking blue lights and neatly organized cabling in a dark room. The lighting is soft and focused, creating a sense of massive computational power and security. The aesthetic is corporate-modern, emphasizing reliability and professional grade infrastructure." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2Hn-iAEXL1fHBewaFYh-QqvWxb7uloGgec1AZidzSbhClK7XmZGZec93vvluYOZl-ZRasSdFrZeBVGXTsMLIIZXxkidTGjprqZwOcq9vlFOPU9l7Cnbr2zbC9fnd7WvHPVMaC0yEKNnivloYpXp6PA24Pw5K0wwTqCvPJ9bLvWA3XljTHmuVM13slNhHThSsttbGqzIRZdvVNSHVIV2JbrvBF-Go83rwwm6ZuOX195LNSBV22z8-Oa3_OIUUGP6F9dM0oU1fQq6c"/>
+</div>
+<div class="flex flex-col justify-center">
+<div class="flex items-center gap-2 mb-1">
+<span class="font-label-caps text-[10px] text-on-tertiary-fixed bg-tertiary-fixed px-2 py-0.5 rounded">CASE STUDY</span>
+<span class="font-body-sm text-body-sm text-outline">Oct 21, 2024</span>
+</div>
+<h4 class="font-h3 text-h3 text-on-surface group-hover:text-primary transition-colors">Enterprise Deployment: Scaling RAG Systems to 10M Documents</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 line-clamp-1">A deep dive into vector database optimization for large-scale corporate knowledge bases...</p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-4">
+<div class="bg-primary text-on-primary p-8 rounded-2xl relative overflow-hidden h-full flex flex-col justify-between">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary/20 rounded-full blur-3xl -mr-16 -mt-16"></div>
+<div class="z-10">
+<h3 class="font-h3 text-h3 text-on-primary mb-stack-sm">Cost Calculator</h3>
+<p class="font-body-md text-body-md text-on-primary/80 mb-stack-lg">Estimate your monthly API consumption across OpenAI, Anthropic, and Google Vertex.</p>
+<div class="space-y-stack-md mb-stack-lg">
+<div class="bg-primary-container p-4 rounded-lg border border-white/10">
+<div class="flex justify-between font-label-caps text-label-caps text-on-primary/60 mb-1">
+<span>Model Choice</span>
+<span class="text-on-primary">GPT-4o</span>
+</div>
+<div class="h-1 bg-white/10 rounded-full">
+<div class="h-full bg-secondary-fixed-dim w-2/3 rounded-full"></div>
+</div>
+</div>
+<div class="bg-primary-container p-4 rounded-lg border border-white/10">
+<div class="flex justify-between font-label-caps text-label-caps text-on-primary/60 mb-1">
+<span>Token Count (Est.)</span>
+<span class="text-on-primary">1.2M / mo</span>
+</div>
+<div class="h-1 bg-white/10 rounded-full">
+<div class="h-full bg-secondary-fixed-dim w-1/2 rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="z-10 mt-auto">
+<div class="flex justify-between items-end mb-stack-md">
+<div class="font-label-caps text-label-caps text-on-primary/60 uppercase">Estimated Monthly Cost</div>
+<div class="font-h2 text-h2">$142.50</div>
+</div>
+<button class="w-full bg-secondary-fixed-dim text-primary font-bold py-3 rounded-lg hover:brightness-110 active:scale-95 transition-all">
+                                Open Full Calculator
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-tertiary text-on-tertiary border-t border-on-tertiary-fixed-variant/30">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop py-stack-lg max-w-container-max mx-auto gap-stack-md">
+<div class="flex flex-col items-center md:items-start">
+<div class="flex items-center gap-2 mb-2">
+<img alt="GrowSkill AI Logo" class="h-6 w-auto brightness-0 invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBl2WT1sfb2oBjwUYJe92LzX65m-N6X0dKmL4zNryreAUfQd7RENBDFdZAn2LtynKPQcTqhumNF9NDIRZ7QsuZRYZP449EB8WTcW1x46jCuxix0FZ2RLf-tx7tMD70g1b8SzL1Ef0RjpgHuD_ZyskVuN5WGqJaPn22QMB41XPQgTHSpfCzQQF5xFtjzn5zA-JPsrYyzCAkFDibI7tTbFCrDMM92sfh1Icd2QR4BXcLWu-tdNdzyHW1RVGf7xBQ1dZCJkz8PSmVCIT4"/>
+<span class="font-h3 text-h3 font-bold text-on-tertiary">GrowSkill AI</span>
+</div>
+<p class="font-body-sm text-body-sm text-tertiary-fixed-dim text-center md:text-left">© 2024 GrowSkill AI. Professional AI Curation &amp; Education Hub.</p>
+</div>
+<nav class="flex flex-wrap justify-center gap-stack-lg">
+<a class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-on-tertiary hover:underline decoration-secondary transition-colors" href="#">Directory</a>
+<a class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-on-tertiary hover:underline decoration-secondary transition-colors" href="#">Comparison Tool</a>
+<a class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-on-tertiary hover:underline decoration-secondary transition-colors" href="#">AI Newsletter</a>
+<a class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-on-tertiary hover:underline decoration-secondary transition-colors" href="#">Privacy</a>
+<a class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-on-tertiary hover:underline decoration-secondary transition-colors" href="#">Submit Resource</a>
+<a class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-on-tertiary hover:underline decoration-secondary transition-colors" href="#">Contact</a>
+</nav>
+<div class="flex gap-4">
+<a class="text-tertiary-fixed-dim hover:text-secondary-fixed-dim transition-colors" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="text-tertiary-fixed-dim hover:text-secondary-fixed-dim transition-colors" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+</div>
+</div>
+</footer>
+</body></html>

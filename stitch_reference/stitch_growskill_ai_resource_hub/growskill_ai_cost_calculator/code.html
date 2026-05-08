@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cost Calculator | GrowSkill AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#071e27",
+                        "inverse-primary": "#bdc2ff",
+                        "surface": "#fbf8ff",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-highest": "#e4e1ea",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#00616d",
+                        "tertiary-container": "#1e333c",
+                        "on-secondary-fixed-variant": "#004f58",
+                        "on-primary-container": "#8690ee",
+                        "surface-container": "#efecf5",
+                        "background": "#fbf8ff",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#f2eff8",
+                        "on-primary-fixed-variant": "#343d96",
+                        "on-secondary": "#ffffff",
+                        "primary": "#000666",
+                        "primary-fixed": "#e0e0ff",
+                        "on-tertiary-container": "#859ba6",
+                        "tertiary-fixed-dim": "#b4cad6",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#1a237e",
+                        "secondary": "#006875",
+                        "on-surface": "#1b1b21",
+                        "secondary-fixed-dim": "#00daf3",
+                        "inverse-surface": "#303036",
+                        "surface-tint": "#4c56af",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#fbf8ff",
+                        "surface-variant": "#e4e1ea",
+                        "on-primary-fixed": "#000767",
+                        "secondary-container": "#00e3fd",
+                        "on-error": "#ffffff",
+                        "tertiary": "#071e27",
+                        "tertiary-fixed": "#cfe6f2",
+                        "outline-variant": "#c6c5d4",
+                        "surface-container-low": "#f5f2fb",
+                        "on-surface-variant": "#454652",
+                        "on-secondary-fixed": "#001f24",
+                        "secondary-fixed": "#9cf0ff",
+                        "outline": "#767683",
+                        "on-tertiary-fixed-variant": "#354a53",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#dbd9e1",
+                        "on-background": "#1b1b21",
+                        "surface-container-high": "#eae7ef",
+                        "primary-fixed-dim": "#bdc2ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "stack-lg": "32px",
+                        "stack-sm": "8px",
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "stack-md": "16px",
+                        "margin-desktop": "48px",
+                        "section-gap": "80px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "body-sm": ["Inter"],
+                        "h1": ["Plus Jakarta Sans"],
+                        "label-caps": ["Inter"],
+                        "h3": ["Plus Jakarta Sans"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "h2": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-sm": ["14px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                        "h1": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "h3": ["24px", {"lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                        "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(69, 90, 100, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased min-h-screen">
+<!-- TopNavBar -->
+<header class="bg-surface docked full-width top-0 border-b border-outline-variant/10 shadow-sm sticky z-50">
+<nav class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-h3 text-h3 font-bold text-primary tracking-tight">GrowSkill AI</div>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Directory</a>
+<a class="text-primary border-b-2 border-secondary pb-1 font-bold font-body-md" href="#">Comparison</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Resources</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Learning</a>
+</div>
+<div class="flex items-center gap-stack-md">
+<div class="relative hidden lg:block">
+<input class="pl-10 pr-4 py-2 bg-surface-container-low border border-outline-variant/30 rounded-lg text-body-sm focus:outline-none focus:ring-2 focus:ring-secondary-container" placeholder="Search models..." type="text"/>
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-caps text-label-caps hover:bg-primary-container transition-all">Get Started</button>
+</div>
+</nav>
+</header>
+<main class="max-w-container-max mx-auto px-margin-desktop py-section-gap">
+<!-- Hero Section -->
+<div class="mb-section-gap max-w-2xl">
+<h1 class="font-h1 text-h1 text-primary mb-stack-md">AI Model Cost Calculator</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Estimate your operational expenses with surgical precision. Compare providers, optimize token usage, and scale your AI integration confidently.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Left Column: Inputs -->
+<div class="lg:col-span-4 flex flex-col gap-stack-lg">
+<div class="bg-surface-container-lowest p-gutter rounded-xl shadow-sm border border-outline-variant/10">
+<h3 class="font-h3 text-h3 text-primary mb-stack-lg">Parameters</h3>
+<div class="space-y-stack-lg">
+<div>
+<label class="block font-body-sm text-body-sm mb-stack-sm text-on-surface-variant">Estimated Monthly Tokens</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low border-outline text-on-surface rounded-lg px-4 py-3 focus:border-secondary focus:ring-2 focus:ring-secondary-container/20 transition-all font-body-md" type="number" value="1000000"/>
+<span class="absolute right-4 top-1/2 -translate-y-1/2 text-outline text-body-sm">Tokens</span>
+</div>
+</div>
+<div>
+<label class="block font-body-sm text-body-sm mb-stack-sm text-on-surface-variant">Preferred Provider</label>
+<select class="w-full bg-surface-container-low border-outline text-on-surface rounded-lg px-4 py-3 focus:border-secondary transition-all font-body-md appearance-none">
+<option>OpenAI</option>
+<option>Anthropic</option>
+<option>Google Cloud Vertex</option>
+<option>Mistral AI</option>
+</select>
+</div>
+<div>
+<label class="block font-body-sm text-body-sm mb-stack-sm text-on-surface-variant">In/Out Ratio (Input vs Output)</label>
+<div class="flex items-center gap-stack-md">
+<input class="flex-grow accent-primary" max="100" min="0" type="range" value="70"/>
+<span class="text-body-sm font-label-caps">70/30</span>
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-lg font-h3 text-h3 hover:opacity-90 transition-opacity active:scale-[0.98]">
+                            Calculate Forecast
+                        </button>
+</div>
+</div>
+<!-- Optimization Card -->
+<div class="bg-primary-container text-on-primary-container p-gutter rounded-xl shadow-sm overflow-hidden relative">
+<div class="relative z-10">
+<div class="flex items-center gap-stack-sm mb-stack-md">
+<span class="material-symbols-outlined text-secondary-fixed-dim">tips_and_updates</span>
+<h3 class="font-label-caps text-label-caps tracking-widest text-on-primary-fixed-variant">OPTIMIZATION TIPS</h3>
+</div>
+<p class="font-h3 text-h3 mb-stack-md">Save up to 40% on API costs</p>
+<ul class="space-y-stack-sm font-body-sm text-body-sm opacity-90">
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-[16px] mt-1">check_circle</span> Implement prompt caching for repetitive system messages.</li>
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-[16px] mt-1">check_circle</span> Use Logit Bias to restrict unnecessary verbosity.</li>
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-[16px] mt-1">check_circle</span> Offload simple tasks to smaller model variants (like GPT-4o-mini).</li>
+</ul>
+</div>
+<!-- Decorative Element -->
+<div class="absolute -bottom-8 -right-8 opacity-10">
+<span class="material-symbols-outlined text-[120px]" data-weight="fill">token</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Results & Comparison -->
+<div class="lg:col-span-8 flex flex-col gap-stack-lg">
+<!-- Main Result Display -->
+<div class="bg-surface-container-lowest p-gutter rounded-xl shadow-sm border border-outline-variant/10 flex flex-col md:flex-row items-center justify-between gap-stack-lg">
+<div>
+<span class="font-label-caps text-label-caps text-on-surface-variant block mb-stack-sm">ESTIMATED MONTHLY COST</span>
+<div class="flex items-baseline gap-2">
+<span class="font-h1 text-[64px] font-extrabold text-primary">$1,240.00</span>
+<span class="font-body-md text-outline">USD / Month</span>
+</div>
+</div>
+<div class="h-32 w-full md:w-64 bg-surface-container-low rounded-lg p-stack-md relative overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover opacity-10" data-alt="A clean business data visualization dashboard displaying upward trending lines and growth metrics. The aesthetic is professional and corporate with a cool blue and grey color scheme. High-key studio lighting emphasizes the clarity and precision of the data points. The mood is optimistic and structured." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzzX57r7R99bXjWWi680MQSMqFi5bmFHfGKnn8GlkpPMKsij8uTzCxbh9SkyfvvV26Bi_zn7XiczOIMc3IxaOH2stUaV0qHNutQosteYObxSpn52-5X485GsmJFCrRoyNC4Xw_O81boNMdyTR--2wQhJ4EeQqBYRoZ-bqL1XG2j_fQj7bOT892BPDLcmMp366zFbIJ3mbM2-uAExLEV6Lufma_429ZpmbMyoybkHC4KP4xVXqFqkqxnBcMDWdxBBsUjtgLn_vB7WA"/>
+<div class="relative z-10 flex flex-col h-full justify-between">
+<span class="text-body-sm font-label-caps text-on-surface-variant">Projected ROI</span>
+<span class="text-h2 font-bold text-secondary">+14.2%</span>
+</div>
+</div>
+</div>
+<!-- Comparison Table/Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+<!-- GPT-4o Card -->
+<div class="glass-card p-gutter rounded-xl flex flex-col justify-between hover:translate-y-[-4px] transition-transform">
+<div class="flex justify-between items-start mb-stack-lg">
+<div>
+<h4 class="font-h3 text-h3 text-primary">GPT-4o</h4>
+<span class="bg-secondary-fixed text-on-secondary-fixed px-2 py-0.5 rounded-full text-[10px] font-bold">TOP PERFORMANCE</span>
+</div>
+<span class="material-symbols-outlined text-outline">architecture</span>
+</div>
+<div class="space-y-stack-sm">
+<div class="flex justify-between text-body-sm">
+<span class="text-on-surface-variant">Input cost</span>
+<span class="font-bold">$5.00 / 1M</span>
+</div>
+<div class="flex justify-between text-body-sm">
+<span class="text-on-surface-variant">Output cost</span>
+<span class="font-bold">$15.00 / 1M</span>
+</div>
+<div class="border-t border-outline-variant/20 pt-stack-sm flex justify-between items-baseline">
+<span class="font-label-caps text-label-caps">EST. TOTAL</span>
+<span class="text-h3 font-bold text-primary">$8.00</span>
+</div>
+</div>
+</div>
+<!-- Claude 3.5 Sonnet Card -->
+<div class="glass-card p-gutter rounded-xl flex flex-col justify-between hover:translate-y-[-4px] transition-transform">
+<div class="flex justify-between items-start mb-stack-lg">
+<div>
+<h4 class="font-h3 text-h3 text-primary">Claude 3.5 Sonnet</h4>
+<span class="bg-primary-fixed text-on-primary-fixed px-2 py-0.5 rounded-full text-[10px] font-bold">BALANCED</span>
+</div>
+<span class="material-symbols-outlined text-outline">psychology</span>
+</div>
+<div class="space-y-stack-sm">
+<div class="flex justify-between text-body-sm">
+<span class="text-on-surface-variant">Input cost</span>
+<span class="font-bold">$3.00 / 1M</span>
+</div>
+<div class="flex justify-between text-body-sm">
+<span class="text-on-surface-variant">Output cost</span>
+<span class="font-bold">$15.00 / 1M</span>
+</div>
+<div class="border-t border-outline-variant/20 pt-stack-sm flex justify-between items-baseline">
+<span class="font-label-caps text-label-caps">EST. TOTAL</span>
+<span class="text-h3 font-bold text-primary">$6.60</span>
+</div>
+</div>
+</div>
+<!-- Gemini 1.5 Pro -->
+<div class="glass-card p-gutter rounded-xl flex flex-col justify-between hover:translate-y-[-4px] transition-transform">
+<div class="flex justify-between items-start mb-stack-lg">
+<div>
+<h4 class="font-h3 text-h3 text-primary">Gemini 1.5 Pro</h4>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 rounded-full text-[10px] font-bold">LONG CONTEXT</span>
+</div>
+<span class="material-symbols-outlined text-outline">history_edu</span>
+</div>
+<div class="space-y-stack-sm">
+<div class="flex justify-between text-body-sm">
+<span class="text-on-surface-variant">Input cost</span>
+<span class="font-bold">$3.50 / 1M</span>
+</div>
+<div class="flex justify-between text-body-sm">
+<span class="text-on-surface-variant">Output cost</span>
+<span class="font-bold">$10.50 / 1M</span>
+</div>
+<div class="border-t border-outline-variant/20 pt-stack-sm flex justify-between items-baseline">
+<span class="font-label-caps text-label-caps">EST. TOTAL</span>
+<span class="text-h3 font-bold text-primary">$5.60</span>
+</div>
+</div>
+</div>
+<!-- Mistral Large -->
+<div class="glass-card p-gutter rounded-xl flex flex-col justify-between hover:translate-y-[-4px] transition-transform">
+<div class="flex justify-between items-start mb-stack-lg">
+<div>
+<h4 class="font-h3 text-h3 text-primary">Mistral Large</h4>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant px-2 py-0.5 rounded-full text-[10px] font-bold">OPEN WEIGHTS</span>
+</div>
+<span class="material-symbols-outlined text-outline">hub</span>
+</div>
+<div class="space-y-stack-sm">
+<div class="flex justify-between text-body-sm">
+<span class="text-on-surface-variant">Input cost</span>
+<span class="font-bold">$4.00 / 1M</span>
+</div>
+<div class="flex justify-between text-body-sm">
+<span class="text-on-surface-variant">Output cost</span>
+<span class="font-bold">$12.00 / 1M</span>
+</div>
+<div class="border-t border-outline-variant/20 pt-stack-sm flex justify-between items-baseline">
+<span class="font-label-caps text-label-caps">EST. TOTAL</span>
+<span class="text-h3 font-bold text-primary">$6.40</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bento Style Education Section -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-stack-md mt-stack-lg">
+<div class="md:col-span-2 bg-surface-container-high p-gutter rounded-xl">
+<div class="flex items-center gap-stack-sm mb-stack-md">
+<span class="material-symbols-outlined text-primary">info</span>
+<h5 class="font-h3 text-h3">How are tokens measured?</h5>
+</div>
+<p class="font-body-md text-on-surface-variant">Tokens are the building blocks of AI language processing. In English, 1,000 tokens are roughly equivalent to 750 words. Costs are typically billed per 1 million (1M) tokens processed by the API.</p>
+</div>
+<div class="bg-secondary-container text-on-secondary-container p-gutter rounded-xl flex flex-col justify-center text-center">
+<span class="material-symbols-outlined text-[48px] mb-stack-sm">calculate</span>
+<p class="font-label-caps text-label-caps font-bold">Precision Audit</p>
+<p class="font-body-sm">Get a detailed breakdown of your enterprise requirements.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-tertiary text-on-tertiary w-full bottom-0 border-t border-on-tertiary-fixed-variant/30 mt-section-gap">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop py-stack-lg max-w-container-max mx-auto gap-stack-md">
+<div class="flex flex-col gap-2">
+<div class="font-h3 text-h3 font-bold text-on-tertiary">GrowSkill AI</div>
+<p class="font-body-sm text-tertiary-fixed-dim max-w-xs">© 2024 GrowSkill AI. Professional AI Curation &amp; Education Hub.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-gutter">
+<a class="font-body-sm text-tertiary-fixed-dim hover:text-on-tertiary hover:underline decoration-secondary transition-colors" href="#">Directory</a>
+<a class="font-body-sm text-secondary-fixed-dim font-bold hover:underline decoration-secondary transition-colors" href="#">Comparison Tool</a>
+<a class="font-body-sm text-tertiary-fixed-dim hover:text-on-tertiary hover:underline decoration-secondary transition-colors" href="#">AI Newsletter</a>
+<a class="font-body-sm text-tertiary-fixed-dim hover:text-on-tertiary hover:underline decoration-secondary transition-colors" href="#">Privacy</a>
+<a class="font-body-sm text-tertiary-fixed-dim hover:text-on-tertiary hover:underline decoration-secondary transition-colors" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</body></html>

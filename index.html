@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GrowSkill_AI | AI Tools, Research, and Resource Hub</title>
+    <meta
+      name="description"
+      content="GrowSkill_AI is a professional AI tools directory, comparison engine, cost estimator, research library, and learning resource hub. Discover, compare, and master AI tools."
+    />
+    <link rel="icon" href="assets/growskill-ai-icon.svg?v=3" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css?v=9" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="GrowSkill_AI home">
+        <img src="assets/growskill-ai-logo.svg?v=6" alt="GrowSkill_AI" />
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#home" data-route="home">Home</a>
+        <a href="#tools" data-route="tools">Tools</a>
+        <a href="#compare" data-route="compare">Compare</a>
+        <a href="#pricing" data-route="pricing">Pricing</a>
+        <a href="#calculator" data-route="calculator">Calculator</a>
+        <a href="#resources" data-route="resources">Resources</a>
+        <a href="#about" data-route="about">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ═══════════════════════ HOME PAGE ═══════════════════════ -->
+      <section id="home" class="page active-page">
+
+        <!-- Hero -->
+        <section class="hero pro-hero">
+          <div class="hero-content">
+            <p class="eyebrow">The AI command center for modern teams</p>
+            <h1>Navigate AI with confidence. Tools, costs, and comparisons — all in one place.</h1>
+            <p>
+              GrowSkill_AI helps learners, founders, and teams discover reliable AI tools,
+              compare real use cases, estimate costs, and turn scattered AI knowledge into
+              practical skill.
+            </p>
+            <div class="proof-badges" aria-label="GrowSkill AI highlights">
+              <span>12+ curated tools</span>
+              <span>Side-by-side comparison</span>
+              <span>Token cost calculator</span>
+              <span>Research-backed</span>
+            </div>
+            <form class="hero-search" role="search">
+              <label class="sr-only" for="homeSearch">Search AI tools and resources</label>
+              <input id="homeSearch" type="search" placeholder="Search AI tools, research, guides, or cost tips..." />
+              <a class="btn btn-primary" href="#tools">Omnisearch</a>
+            </form>
+            <div class="trend-row" aria-label="Trending topics">
+              <span>Trending</span>
+              <a href="#tools">LLMs</a>
+              <a href="#tools">Image synthesis</a>
+              <a href="#calculator">Token costs</a>
+            </div>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#tools">Browse Tools</a>
+              <a class="btn btn-secondary" href="#pricing">View Pricing</a>
+            </div>
+          </div>
+          <div class="hero-visual" aria-label="AI resource hub preview">
+            <div class="neon-3d-module" aria-hidden="true">
+              <span class="module-plane module-plane-one"></span>
+              <span class="module-plane module-plane-two"></span>
+              <span class="module-plane module-plane-three"></span>
+            </div>
+            <img
+              class="hero-photo"
+              src="https://images.unsplash.com/photo-1674027444485-cec3da58eef4?auto=format&fit=crop&w=1200&q=80"
+              alt="Professional AI dashboard with data visualization and automation workflows"
+            />
+            <div class="hero-visual-card">
+              <strong>Curated</strong>
+              <span>Tools, research, and cost intelligence</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Trust strip -->
+        <section class="section trust-strip" aria-label="GrowSkill AI trust indicators">
+          <article>
+            <span class="trust-icon">LR</span>
+            <strong>For learners</strong>
+            <span>Roadmaps, plain-language guides, and skill-building resources.</span>
+          </article>
+          <article>
+            <span class="trust-icon">TM</span>
+            <strong>For teams</strong>
+            <span>Tool comparisons, pricing awareness, and workflow fit checks.</span>
+          </article>
+          <article>
+            <span class="trust-icon">BD</span>
+            <strong>For builders</strong>
+            <span>Research signals, model concepts, and implementation-oriented notes.</span>
+          </article>
+        </section>
+
+        <!-- Feature overview -->
+        <section class="section split feature-overview">
+          <div>
+            <p class="section-kicker">All-in-one AI</p>
+            <h2>A Practical Command Center for AI Decisions</h2>
+            <p>
+              GrowSkill_AI is built for people who need clarity before investing time,
+              budget, or team attention. Founders can compare tools, students can learn
+              fundamentals, teams can estimate API usage, and builders can track research
+              signals without losing context.
+            </p>
+            <div class="mini-list">
+              <span>Searchable directory</span>
+              <span>Side-by-side comparison</span>
+              <span>Token cost estimator</span>
+              <span>Research and news feed</span>
+            </div>
+          </div>
+          <div class="feature-image-panel" aria-label="AI command center workspace">
+            <img
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80"
+              alt="Analytics dashboard used for comparing AI tools and usage decisions"
+            />
+            <div class="feature-image-caption">
+              <strong>Decision-ready workspace</strong>
+              <span>Search, compare, estimate, and learn from one organized interface.</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Outcome section -->
+        <section class="section outcome-section">
+          <div class="section-heading-row">
+            <div>
+              <p class="section-kicker">What users get</p>
+              <h2>Everything needed to choose and use AI wisely.</h2>
+            </div>
+            <a class="btn btn-secondary" href="#resources">Explore resources</a>
+          </div>
+          <div class="page-preview-grid">
+            <article>
+              <span class="icon-label">01</span>
+              <h3>AI Tools Directory</h3>
+              <p>Filter by category, pricing model, popularity, and best-fit use case.</p>
+            </article>
+            <article>
+              <span class="icon-label">02</span>
+              <h3>Tool Detail Pages</h3>
+              <p>Review features, pros, cons, token notes, and practical usage tips.</p>
+            </article>
+            <article>
+              <span class="icon-label">03</span>
+              <h3>Comparison Engine</h3>
+              <p>Select multiple tools and compare pricing, strengths, limitations, and efficiency.</p>
+            </article>
+            <article>
+              <span class="icon-label">04</span>
+              <h3>Cost Calculator</h3>
+              <p>Estimate monthly usage costs and learn simple ways to reduce token waste.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section testimonial-section" id="testimonials">
+          <div class="section-heading-row">
+            <div>
+              <p class="section-kicker">Social proof</p>
+              <h2>Trusted by learners, founders, and teams.</h2>
+            </div>
+          </div>
+          <div class="testimonial-grid" id="testimonialGrid"></div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section faq-section" id="faq">
+          <div class="faq-layout">
+            <div class="faq-header">
+              <p class="section-kicker">FAQ</p>
+              <h2>Frequently asked questions</h2>
+              <p>Can't find what you're looking for? <a href="#about">Contact us</a> and we'll get back to you.</p>
+            </div>
+            <div class="faq-list" id="faqList"></div>
+          </div>
+        </section>
+
+        <!-- Conversion CTA -->
+        <section class="section conversion-panel">
+          <div>
+            <p class="section-kicker">Start smarter</p>
+            <h2>Stop guessing which AI tools are worth your time.</h2>
+            <p>
+              Use GrowSkill_AI as your practical AI command center: discover the right
+              tools, understand costs, compare options, and build real skill with less noise.
+            </p>
+          </div>
+          <a class="btn btn-primary" href="#tools">Start exploring</a>
+        </section>
+      </section>
+
+      <!-- ═══════════════════════ TOOLS PAGE ═══════════════════════ -->
+      <section id="tools" class="page">
+        <section class="page-hero">
+          <p class="eyebrow">AI tools directory</p>
+          <h1>Search, filter, and inspect AI tools.</h1>
+          <p>Every listing includes purpose, pricing, use cases, token notes, features, pros, cons, and popularity indicators.</p>
+        </section>
+
+        <section class="section directory-shell">
+          <aside class="filters-panel" aria-label="Tool filters">
+            <label for="toolSearch">Search directory</label>
+            <input id="toolSearch" type="search" placeholder="Search tools, use cases, features..." autocomplete="off" />
+
+            <label for="categoryFilter">Category</label>
+            <select id="categoryFilter">
+              <option value="all">All categories</option>
+              <option value="Assistant">Assistant</option>
+              <option value="Coding">Coding</option>
+              <option value="Research">Research</option>
+              <option value="Image">Image</option>
+              <option value="Video">Video</option>
+              <option value="Automation">Automation</option>
+              <option value="Productivity">Productivity</option>
+            </select>
+
+            <label for="pricingFilter">Pricing</label>
+            <select id="pricingFilter">
+              <option value="all">All pricing</option>
+              <option value="Free">Completely free</option>
+              <option value="Freemium">Freemium</option>
+              <option value="Paid">Paid tiers</option>
+              <option value="Pay-per-use">Pay-per-use</option>
+            </select>
+
+            <div class="filter-note">
+              <strong>Tip</strong>
+              <p>For API tools, always check current pricing before production usage. Costs change quickly.</p>
+            </div>
+          </aside>
+
+          <div>
+            <div class="results-bar">
+              <p id="toolCount">Showing tools</p>
+              <button class="btn btn-ghost" type="button" id="resetFilters">Reset filters</button>
+            </div>
+            <div class="tool-grid" id="toolGrid"></div>
+          </div>
+        </section>
+
+        <section class="section detail-panel" id="toolDetail" aria-live="polite"></section>
+      </section>
+
+      <!-- ═══════════════════════ COMPARE PAGE ═══════════════════════ -->
+      <section id="compare" class="page">
+        <section class="page-hero">
+          <p class="eyebrow">Tool comparison</p>
+          <h1>Compare AI tools side-by-side.</h1>
+          <p>Select up to four tools and review their category, pricing, use cases, efficiency, strengths, and tradeoffs.</p>
+        </section>
+
+        <section class="section compare-picker" id="comparePicker"></section>
+        <section class="section comparison-table-wrap">
+          <div class="table-scroller">
+            <table class="comparison-table" id="comparisonTable"></table>
+          </div>
+        </section>
+      </section>
+
+      <!-- ═══════════════════════ PRICING PAGE ═══════════════════════ -->
+      <section id="pricing" class="page">
+        <section class="page-hero pricing-hero">
+          <p class="eyebrow">Model token lab</p>
+          <h1>Compare AI roles by token behavior, not just price.</h1>
+          <p>Choose the right model profile for each task by comparing typical request size, response-length impact, and practical efficiency.</p>
+        </section>
+
+        <section class="section pricing-section token-lab">
+          <div class="token-lab-intro glass-panel">
+            <div class="token-lab-copy">
+              <p class="section-kicker">Usage intelligence</p>
+              <h2>A creative pricing view for model selection.</h2>
+              <p>
+                Token consumption changes by role, reasoning depth, and response length.
+                This tab translates that into practical model profiles so users can pick
+                the right AI for research, analysis, experiments, or everyday creation.
+              </p>
+            </div>
+            <div class="token-core" aria-hidden="true">
+              <span class="token-core-face face-a"></span>
+              <span class="token-core-face face-b"></span>
+              <span class="token-core-face face-c"></span>
+              <strong>AI</strong>
+            </div>
+          </div>
+
+          <div class="model-token-grid card-3d-wrapper">
+            <article class="model-token-card card-3d">
+              <div class="model-token-top">
+                <span class="role-chip">RS</span>
+                <div>
+                  <h3>Researcher</h3>
+                  <p>Best for evidence gathering, citations, synthesis, and long context review.</p>
+                </div>
+              </div>
+              <div class="request-size">
+                <span>Tokens per request</span>
+                <strong>3,200</strong>
+              </div>
+              <div class="length-bars" aria-label="Researcher token usage by response length">
+                <div><span>Short</span><i style="--bar: 34%"></i><b>900</b></div>
+                <div><span>Standard</span><i style="--bar: 68%"></i><b>2,400</b></div>
+                <div><span>Deep</span><i style="--bar: 92%"></i><b>5,800</b></div>
+              </div>
+              <p class="efficiency-note">Use for high-stakes research, then summarize outputs with a lighter model.</p>
+            </article>
+
+            <article class="model-token-card card-3d premium-token-card">
+              <div class="popular-badge">Deep Reasoning</div>
+              <div class="model-token-top">
+                <span class="role-chip">SC</span>
+                <div>
+                  <h3>AI Scientist</h3>
+                  <p>Best for hypothesis testing, technical reasoning, and experimental planning.</p>
+                </div>
+              </div>
+              <div class="request-size">
+                <span>Tokens per request</span>
+                <strong>4,800</strong>
+              </div>
+              <div class="length-bars" aria-label="AI Scientist token usage by response length">
+                <div><span>Short</span><i style="--bar: 42%"></i><b>1,200</b></div>
+                <div><span>Standard</span><i style="--bar: 78%"></i><b>3,600</b></div>
+                <div><span>Deep</span><i style="--bar: 100%"></i><b>8,500</b></div>
+              </div>
+              <p class="efficiency-note">Reserve for complex reasoning where accuracy matters more than speed.</p>
+            </article>
+
+            <article class="model-token-card card-3d">
+              <div class="model-token-top">
+                <span class="role-chip">AN</span>
+                <div>
+                  <h3>Analyst</h3>
+                  <p>Best for spreadsheets, dashboards, summaries, planning, and decision support.</p>
+                </div>
+              </div>
+              <div class="request-size">
+                <span>Tokens per request</span>
+                <strong>1,800</strong>
+              </div>
+              <div class="length-bars" aria-label="Analyst token usage by response length">
+                <div><span>Short</span><i style="--bar: 24%"></i><b>600</b></div>
+                <div><span>Standard</span><i style="--bar: 48%"></i><b>1,800</b></div>
+                <div><span>Deep</span><i style="--bar: 70%"></i><b>4,000</b></div>
+              </div>
+              <p class="efficiency-note">The balanced profile for most business and learning workflows.</p>
+            </article>
+
+            <article class="model-token-card card-3d">
+              <div class="model-token-top">
+                <span class="role-chip">CR</span>
+                <div>
+                  <h3>Creator</h3>
+                  <p>Best for drafts, rewrites, social content, lesson outlines, and quick ideation.</p>
+                </div>
+              </div>
+              <div class="request-size">
+                <span>Tokens per request</span>
+                <strong>900</strong>
+              </div>
+              <div class="length-bars" aria-label="Creator token usage by response length">
+                <div><span>Short</span><i style="--bar: 14%"></i><b>300</b></div>
+                <div><span>Standard</span><i style="--bar: 30%"></i><b>900</b></div>
+                <div><span>Deep</span><i style="--bar: 44%"></i><b>2,200</b></div>
+              </div>
+              <p class="efficiency-note">Use for high-volume requests and escalate only the final work.</p>
+            </article>
+          </div>
+
+          <div class="token-comparison glass-panel">
+            <div>
+              <p class="section-kicker">Fast comparison</p>
+              <h2>Model roles at a glance.</h2>
+            </div>
+            <div class="table-scroller">
+              <table class="comparison-table token-table">
+                <thead>
+                  <tr>
+                    <th>Model role</th>
+                    <th>Typical request</th>
+                    <th>Short response</th>
+                    <th>Standard response</th>
+                    <th>Deep response</th>
+                    <th>Efficiency advice</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Researcher</td>
+                    <td>3,200 tokens</td>
+                    <td>900</td>
+                    <td>2,400</td>
+                    <td>5,800</td>
+                    <td>Great for evidence-heavy tasks.</td>
+                  </tr>
+                  <tr>
+                    <td>AI Scientist</td>
+                    <td>4,800 tokens</td>
+                    <td>1,200</td>
+                    <td>3,600</td>
+                    <td>8,500</td>
+                    <td>Use only for deep reasoning.</td>
+                  </tr>
+                  <tr>
+                    <td>Analyst</td>
+                    <td>1,800 tokens</td>
+                    <td>600</td>
+                    <td>1,800</td>
+                    <td>4,000</td>
+                    <td>Best default for teams.</td>
+                  </tr>
+                  <tr>
+                    <td>Creator</td>
+                    <td>900 tokens</td>
+                    <td>300</td>
+                    <td>900</td>
+                    <td>2,200</td>
+                    <td>Best for repeatable content work.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- ═══════════════════════ CALCULATOR PAGE ═══════════════════════ -->
+      <section id="calculator" class="page">
+        <section class="page-hero">
+          <p class="eyebrow">Token cost estimator</p>
+          <h1>Estimate usage before you commit.</h1>
+          <p>Model a monthly workload, then review optimization tips for keeping token usage efficient.</p>
+        </section>
+
+        <section class="section calculator-layout">
+          <form class="calculator-card" id="costForm">
+            <label for="modelRate">Estimated blended cost per 1M tokens</label>
+            <select id="modelRate">
+              <option value="0.15">Budget model - $0.15 / 1M tokens</option>
+              <option value="1.25" selected>Balanced model - $1.25 / 1M tokens</option>
+              <option value="8">Frontier model - $8.00 / 1M tokens</option>
+              <option value="25">Premium multimodal - $25.00 / 1M tokens</option>
+            </select>
+
+            <label for="requestsPerDay">Requests per day</label>
+            <input id="requestsPerDay" type="number" min="1" value="500" />
+
+            <label for="inputTokens">Average input tokens per request</label>
+            <input id="inputTokens" type="number" min="1" value="900" />
+
+            <label for="outputTokens">Average output tokens per request</label>
+            <input id="outputTokens" type="number" min="1" value="450" />
+
+            <label for="cacheSavings">Estimated caching or prompt-reuse savings</label>
+            <input id="cacheSavings" type="range" min="0" max="70" value="20" />
+            <output id="savingsOutput">20%</output>
+          </form>
+
+          <aside class="calculator-result" aria-live="polite">
+            <p class="section-kicker">Monthly estimate</p>
+            <strong id="monthlyCost">$0.00</strong>
+            <span id="monthlyTokens">0 tokens</span>
+            <div class="cost-tips">
+              <h3>Optimization tips</h3>
+              <ul>
+                <li>Summarize long context before repeated calls.</li>
+                <li>Cache stable system prompts and retrieved documents.</li>
+                <li>Use smaller models for classification, routing, and extraction.</li>
+                <li>Set concise output formats to reduce unnecessary completion tokens.</li>
+              </ul>
+            </div>
+          </aside>
+        </section>
+      </section>
+
+      <!-- ═══════════════════════ RESOURCES PAGE ═══════════════════════ -->
+      <section id="resources" class="page">
+        <section class="page-hero">
+          <p class="eyebrow">Resource center</p>
+          <h1>Curated learning paths, guides, docs, and project material.</h1>
+          <p>Browse resources by category and difficulty level for students, professionals, founders, and technical builders.</p>
+        </section>
+
+        <section class="section controls-row" aria-label="Resource filters">
+          <button class="chip active" type="button" data-resource-filter="all">All</button>
+          <button class="chip" type="button" data-resource-filter="Beginner">Beginner</button>
+          <button class="chip" type="button" data-resource-filter="Intermediate">Intermediate</button>
+          <button class="chip" type="button" data-resource-filter="Advanced">Advanced</button>
+          <button class="chip" type="button" data-resource-filter="Business">Business</button>
+        </section>
+
+        <section class="section resource-grid" id="resourceGrid"></section>
+      </section>
+
+      <!-- ═══════════════════════ CONTACT PAGE ═══════════════════════ -->
+      <section id="about" class="page">
+        <section class="page-hero">
+          <p class="eyebrow">About and contact</p>
+          <h1>Built for clear AI decisions.</h1>
+          <p>GrowSkill_AI helps users discover tools, understand costs, learn responsibly, and keep up with research.</p>
+        </section>
+
+        <section class="section contact-layout">
+          <div>
+            <p class="section-kicker">Mission</p>
+            <h2>Make AI skill development practical, current, and trustworthy.</h2>
+            <p>
+              The website is designed as a professional directory and learning hub with a stronger
+              user experience than a basic link collection: richer tool metadata, comparison,
+              cost planning, research context, and a documented design system.
+            </p>
+            <div class="roadmap">
+              <h3>Next product roadmap</h3>
+              <ul>
+                <li>User accounts with saved tools and comparisons</li>
+                <li>Community tool submissions and editorial review</li>
+                <li>Verified pricing API integrations</li>
+                <li>Weekly AI research digest newsletter</li>
+              </ul>
+            </div>
+          </div>
+
+          <form class="contact-form">
+            <label for="contactName">Name</label>
+            <input id="contactName" type="text" placeholder="Your name" />
+            <label for="contactEmail">Email</label>
+            <input id="contactEmail" type="email" placeholder="you@example.com" />
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" rows="5" placeholder="Suggest a tool, resource, or partnership idea"></textarea>
+            <button class="btn btn-primary" type="button">Send Message</button>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer" aria-label="Site footer">
+      <div class="footer-cta">
+        <div>
+          <p class="section-kicker">Grow smarter with AI</p>
+          <h2>Use one decision hub for tools, research, and cost planning.</h2>
+        </div>
+        <a class="btn btn-primary" href="#tools">Explore AI tools</a>
+      </div>
+
+      <div class="footer-inner">
+        <section class="footer-brand-col" aria-label="AI resource hub summary">
+          <p class="footer-mini-title">AI resource hub</p>
+          <p class="footer-tagline">
+            Discover reliable tools, compare options, learn responsibly, and estimate usage costs.
+          </p>
+          <div class="footer-social" aria-label="Social links">
+            <a href="#" aria-label="X / Twitter" class="social-icon">X</a>
+            <a href="#" aria-label="Instagram" class="social-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7.75 2h8.5A5.76 5.76 0 0 1 22 7.75v8.5A5.76 5.76 0 0 1 16.25 22h-8.5A5.76 5.76 0 0 1 2 16.25v-8.5A5.76 5.76 0 0 1 7.75 2Zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.25-2.3a1.05 1.05 0 1 1 0 2.1 1.05 1.05 0 0 1 0-2.1Z"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="LinkedIn" class="social-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6.94 8.96H3.72V20h3.22V8.96ZM5.33 4A1.86 1.86 0 1 0 5.3 7.72 1.86 1.86 0 0 0 5.33 4Zm15.02 9.65c0-3.04-1.62-4.45-3.78-4.45a3.25 3.25 0 0 0-2.95 1.62h-.04V8.96h-3.09V20h3.22v-5.46c0-1.44.27-2.83 2.05-2.83 1.76 0 1.78 1.65 1.78 2.93V20h3.22v-6.35h-.41Z"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="YouTube" class="social-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21.58 7.18a2.76 2.76 0 0 0-1.94-1.95C17.92 4.77 12 4.77 12 4.77s-5.92 0-7.64.46a2.76 2.76 0 0 0-1.94 1.95A28.8 28.8 0 0 0 1.96 12a28.8 28.8 0 0 0 .46 4.82 2.76 2.76 0 0 0 1.94 1.95c1.72.46 7.64.46 7.64.46s5.92 0 7.64-.46a2.76 2.76 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22.04 12a28.8 28.8 0 0 0-.46-4.82ZM10 15.25v-6.5L15.5 12 10 15.25Z"/>
+              </svg>
+            </a>
+          </div>
+        </section>
+
+        <section class="footer-nav-col" aria-label="Product navigation">
+          <h3 class="footer-col-title">Product</h3>
+          <nav>
+            <a href="#tools">AI Tools Directory</a>
+            <a href="#compare">Tool Comparison</a>
+            <a href="#calculator">Cost Calculator</a>
+            <a href="#resources">Resource Center</a>
+          </nav>
+        </section>
+
+        <section class="footer-nav-col" aria-label="Learning navigation">
+          <h3 class="footer-col-title">Learn</h3>
+          <nav>
+            <a href="#research">Research Updates</a>
+            <a href="#resources">Prompt Guides</a>
+            <a href="#resources">Responsible AI</a>
+            <a href="#about">About the hub</a>
+          </nav>
+        </section>
+
+        <section class="footer-newsletter-col" aria-label="Newsletter signup">
+          <h3 class="footer-col-title">AI Brief</h3>
+          <p class="footer-newsletter-desc">
+            Get practical AI tool picks, research notes, and cost-saving ideas.
+          </p>
+          <form class="footer-newsletter-form">
+            <label class="sr-only" for="footerEmail">Email address</label>
+            <input id="footerEmail" type="email" placeholder="you@example.com" />
+            <button class="btn footer-subscribe-btn" type="button">Join the brief</button>
+          </form>
+          <p class="footer-privacy-note">No spam. Only useful AI updates.</p>
+        </section>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 GrowSkill_AI. Tool pricing and model details should be verified before production use.</p>
+        <nav class="footer-bottom-links" aria-label="Legal links">
+          <a href="#about">Contact</a>
+          <a href="#about">Privacy</a>
+          <a href="#about">Terms</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="script.js?v=4"></script>
+  </body>
+</html>
